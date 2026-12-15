@@ -69,16 +69,18 @@ segments:
 slideshow:
   - image: /assets/img/photos/transport-crate.jpg
     alt: A finished timber crate, marked and labelled.
-  - image: /assets/img/photos/24072618.jpg
-    alt: A wrapped work set into a foam-cornered travel frame.
   - image: /assets/img/photos/transport-vans.jpg
     alt: Two white vans parked by a park.
-  - image: /assets/img/photos/transport-hanging.jpg
+  - image: /assets/img/photos/24072618.jpg
+    alt: A wrapped work set into a foam-cornered travel frame.
+  - image: /assets/img/photos/240726-102.jpg
     alt: An art handler lifting a large painting into place.
   - image: /assets/img/photos/24072689-copy-1.jpg
     alt: Moving artworks
-  - image: /assets/img/photos/transport-van-racks.jpg
-    alt: Racking and straps inside a fine art van.
+  - image: /assets/img/photos/240726-08.jpg
+    alt: ""
+  - image: /assets/img/photos/240726-18.jpg
+  - image: /assets/img/photos/240726-43.jpg
 panel:
   text: >-
     Tell us what is moving, from where and to where, and we will come back with
