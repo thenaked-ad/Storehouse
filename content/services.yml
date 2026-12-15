@@ -1,15 +1,13 @@
 segments:
   - title: Overview
     text: >-
-      We run the behind-the-scenes work for private collectors, artists and
-      artist estates. That means the records, images, condition, storage and
-      movement of every work, all kept in one place and handled by one team.
+      We run the behind-the-scenes work for **private collectors, artists and
+      artist estates.** That means the **storage, movement, records, images, and
+      condition of every work**, all kept in one place and handled by one team.
 
 
-      We're a small team from the art world, with backgrounds in art history,
-      commercial galleries and fine art handling. We've catalogued thousands of
-      works, moved and stored hundreds and helped advise, coordinate and handle
-      countless exhibitions and projects.
+      We've catalogued thousands of works, moved and stored hundreds and helped
+      advise, coordinate and handle countless exhibitions and projects.
   - title: Private Collectors
     text: >-
       A collection grows faster than the records kept on it. We can:
@@ -63,8 +61,8 @@ slideshow:
   - image: /assets/img/photos/services-pastel.jpg
     alt: A pastel drawing photographed square-on against a white wall.
 panel:
-  text: Whatever you need stored, photographed, catalogued or managed, most
-    clients begin with a site visit or collection audit. Get in touch to arrange
-    one.
+  text: >-
+    Whatever you need stored, photographed, catalogued or managed, most clients
+    begin with a site visit or collection audit. Get in touch to arrange one.
   button: Get in touch
   email_subject: Collection Care & Management enquiry
