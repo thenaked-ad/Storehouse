@@ -8,8 +8,8 @@ segments:
       specialist art handlers on the job.
 
 
-      Handling and transport are charged by the hour, per van and per art
-      handler. Anything else a project needs, such as materials, crating,
+      **Handling and transport are charged by the hour, per van and per art
+      handler.** Anything else a project needs, such as materials, crating,
       builds, condition reports or outside specialists, is quoted up front.
   - title: Installation & Exhibition Services
     text: >-
@@ -81,7 +81,8 @@ slideshow:
   - image: /assets/img/photos/transport-van-racks.jpg
     alt: Racking and straps inside a fine art van.
 panel:
-  text: Tell us what is moving, from where and to where, and we will come back
-    with a plan and a price.
+  text: >-
+    Tell us what is moving, from where and to where, and we will come back with
+    a plan and a price.
   button: Get in touch
   email_subject: Handling & Transport enquiry
