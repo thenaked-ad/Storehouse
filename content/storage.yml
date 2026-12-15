@@ -4,18 +4,19 @@ segments:
       Fine art storage on a **bonded site** in Park Royal, London, with
       **climate-controlled** and **ambient** space.
 
-      - Artworks are only ever handled by **specialist art handlers**. 
+      - **No intake fees. No release fees.** You pay for the space your work
+      takes up, and nothing to bring it in or take it out.
 
-      - On arrival, every work is checked in against its paperwork, given a
-      Storehouse reference alongside your own inventory number, and placed in
-      the storage best suited to it. Everything is logged in your inventory, so
-      you always know what’s in store. 
+      - **Your inventory, every month.** On arrival, each work is matched to its
+      paperwork, given a Storehouse reference alongside your own inventory
+      number, and stored where it's best suited. Your inventory is shared with
+      you and sent at the end of every month, so you always know exactly what's
+      in store and what it's costing you.
 
-      - While your work is with us, we can provide packing and crating,
-      condition reports, photography, and coordinate conservation/framing.
+      - Artworks are only ever handled by **specialist art handlers.**
 
-      - When your work is ready to leave, we prepare it for collection or
-      delivery. **We do not charge release fees.**
+      - We can also provide **packing and crating, condition reports,
+      photography,** and coordinate conservation or framing.
   - title: Billing
     text: >+
       Storage 
@@ -92,7 +93,9 @@ slideshow:
   - image: /assets/img/photos/storage-loading-door.jpg
     alt: The loading door of the warehouse.
   - image: /assets/img/photos/storage-crates.jpg
-    alt: Two marked Storehouse crates standing on their bearers inside the facility.
+    alt: >-
+      Two marked Storehouse crates standing on their bearers inside the
+      facility.
   - image: /assets/img/photos/organised-wooden-crate-warehouse.png
     alt: Crate storage
   - image: /assets/img/photos/24072652.jpg
@@ -100,8 +103,9 @@ slideshow:
   - image: /assets/img/photos/storage-racking.jpg
     alt: Wrapped works standing in racking in the store.
 panel:
-  text: Every collection is different. Tell us about the works you’d like to
-    store, their size, number and how they’re packed, and we’ll prepare a quote
-    suited to them.
+  text: >-
+    Every collection is different. Tell us about the works you’d like to store,
+    their size, number and how they’re packed, and we’ll prepare a quote suited
+    to them.
   button: Get a quote
   email_subject: Storage Quote
